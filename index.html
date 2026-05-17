@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Webshop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 class="logo" onclick="showHome()">Mini Webshop</h1>
+    <nav>
+      <ul id="menu">
+        <li><button onclick="showHome()">Főoldal</button></li>
+      </ul>
+    </nav>
+    <div class="header-buttons">
+      <button onclick="toggleSearch()">Keresés</button>
+      <button onclick="toggleCart()">Kosár (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <div id="search-box" class="hidden">
+    <input type="text" id="search-input" placeholder="Keresés a kategóriában..." oninput="searchProducts()">
+  </div>
+
+  <main id="main"></main>
+
+  <aside id="cart">
+    <h2>Kosár</h2>
+    <div id="cart-items"></div>
+    <p id="cart-total">Összesen: 0 $</p>
+    <button onclick="toggleCart()">Bezár</button>
+  </aside>
+
+  <footer>
+    <p>Készítette: Juhász József | Minden jog fenntartva &copy; 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
